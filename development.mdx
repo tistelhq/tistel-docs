@@ -1,0 +1,25 @@
+---
+title: Development
+description: Editing docs locally.
+---
+
+You don't need a local dev server to work with Tistel. Every push to your
+default branch triggers a fresh build and deploys to your docs URL in seconds.
+
+That said, if you'd rather preview locally before pushing, any Markdown or MDX
+editor renders most of what you write. Links between pages and custom
+components (like `<Steps>` or `<Callout>`) only render correctly after a Tistel
+build, so the usual workflow is:
+
+<Steps>
+  <Step title="Edit">
+    Make changes in your editor.
+  </Step>
+  <Step title="Push">
+    Commit and push.
+  </Step>
+  <Step title="Preview">
+    Your docs URL updates within seconds. If the build fails, Tistel shows the
+    error in your project dashboard.
+  </Step>
+</Steps>

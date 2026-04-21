@@ -1,0 +1,36 @@
+---
+title: Images
+description: Adding images to your pages.
+---
+
+Drop images into the `images/` directory and reference them with an absolute
+path.
+
+```mdx
+![Diagram of the build pipeline](/images/pipeline.png)
+```
+
+Supported formats: PNG, JPG, GIF, WebP, SVG.
+
+## Figures with captions
+
+For images that need a caption, wrap in a `<Frame>`:
+
+```mdx
+<Frame caption="Build pipeline from push to live">
+  ![Pipeline](/images/pipeline.png)
+</Frame>
+```
+
+## Logo and favicon
+
+The site logo and favicon are configured in `tistel.json`, not per-page. Put
+those assets anywhere in the repo and reference them with an absolute path
+from `tistel.json`:
+
+```json
+{
+  "logo": { "light": "/logo/light.svg", "dark": "/logo/dark.svg" },
+  "favicon": "/favicon.svg"
+}
+```

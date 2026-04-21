@@ -1,0 +1,45 @@
+---
+title: Code
+description: Syntax highlighting, code groups, and inline code.
+---
+
+## Inline code
+
+Wrap short snippets in backticks: `const value = 42`.
+
+## Code blocks
+
+Fenced code blocks support syntax highlighting. Add the language after the
+opening fence.
+
+```ts
+type User = {
+  id: string
+  email: string
+}
+
+function greet(user: User) {
+  return `Hello, ${user.email}`
+}
+```
+
+## Code groups
+
+Use `<CodeGroup>` to show the same command in multiple languages or runtimes.
+Learners pick the tab that matches their stack.
+
+<CodeGroup>
+
+```bash npm
+npm install tistel
+```
+
+```bash bun
+bun add tistel
+```
+
+```bash pnpm
+pnpm add tistel
+```
+
+</CodeGroup>
